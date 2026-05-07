@@ -1,0 +1,2 @@
+# Portas_logicas
+Simulação 
